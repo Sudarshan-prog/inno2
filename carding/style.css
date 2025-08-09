@@ -1,0 +1,71 @@
+p{
+    margin: 0;
+    padding: 0;
+}
+.bg-container{
+    background-color: blueviolet;
+    height:97vh;
+    width: 219vh;
+    padding-top: 15vh;
+}
+.card1{
+    background-color: white;
+    height: 73vh;
+    width: 50vh;
+    margin-left: 50vh;
+    border-radius: 10px;
+    padding-top:4px;
+    padding-left: 3vh;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    display: inline-block;
+}
+.card2{
+    background-color: white;
+    height: 73vh;
+    width: 50vh;
+    margin-left: 50vh;
+    border-radius: 10px;
+    padding-top:4px;
+    padding-left: 3vh;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    display: inline-block;
+    margin-left: 50px;
+}
+.imro{
+    width: 25vh;
+    height: 35vh;
+    margin-left: 10vh;
+}
+.pricy{
+    color: black;
+}
+.buye1{
+    background-color: blueviolet;
+    border-width: 0px;
+    color: white;
+    height: 8vh;
+    width: 20vh;
+    margin-bottom: 10vh;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+.buye2{
+    color: black;
+    height: 8vh;
+    width: 20vh;
+    margin-bottom: 10vh;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+.bute{
+    margin-top: 15px;
+}
+.blinking-text {
+        animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+        0% { opacity: 1; }
+        50% { opacity: 0; }
+        100% { opacity: 1; }
+    }
